@@ -27,8 +27,8 @@ public class Main {
                 queue.poll();
             }
         }
-        return queue.poll().num * queue.poll().num * queue.poll().num;
 
+        return queue.poll().num * queue.poll().num * queue.poll().num;
     }
 
 
@@ -42,6 +42,5 @@ public class Main {
         var result = calculate(list);
         System.out.println(result);
     }
-
 }
 
